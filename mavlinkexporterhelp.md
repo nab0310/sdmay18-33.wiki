@@ -2,8 +2,6 @@
 
 ---
 
-Hello and welcome to the mess that is the MAVLinkExporter Class. At this point I don't really know why your here.
-
 If you haven't read it go back and read the [Modifications page](QGC_Modification) you should do so, I will be moving on assuming that you have comprehended all of that so far.
 
 ## Overview
