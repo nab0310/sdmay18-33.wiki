@@ -2,7 +2,7 @@
 
 ---
 
-Hello and welcome to the mess that is our modifications to QGroundControl. At the end of this page I hope you have enough knowledge to be able to modify the code on your own!
+Hello and welcome to the wiki for making modifications to QGroundControl. At the end of this page I hope you have enough knowledge to be able to modify the code on your own!
 
 The majority of our modifications to stock QGroundControl were centered around the way it handles MAVLink messages. 
 
